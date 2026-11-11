@@ -19,11 +19,12 @@ It is the PC counterpart of [Zenno Rob Roy](https://github.com/Calandagan/Zenno-
 - Required skills, priority groups, blacklists, discounts, prerequisites, automatic skill purchasing and an optional spend of leftover points.
 - Your in-game support-card decks in your presets: pick one and send its hint skills to Required, Priority or Blacklist.
 - **Independent Training** loops: wait for the game's clock, collect, buy skills, complete and start the next one.
-- **Dailies:** Team Trials, Daily Sale, Daily Races and Daily Legend Races.
+- **Dailies:** Team Trials, Daily Sale, Daily Races, Daily Legend Races and Story Events, plus an optional Autopilot that starts runs and dailies on its own.
+- Optional **game speed & skips**: faster game speed and skipped Career dialogue, training animations and race playback.
 - Presets, scheduled tasks, Runs & Stats with detailed Run details, and detailed logs.
 - A watchdog that recovers stuck screens: it unsticks, restarts the task and, as a last resort, restarts the game (limited per hour), with sound and Discord alerts.
 - Optional Discord notifications for completed Careers, manual stops and errors.
-- Built-in tools: Champions Meeting reference, CM Team Planner (from your own account), Race Simulator, HP Calculator and Career Lab.
+- Built-in tools: Career Lab (with Career and race recording) and Career Advisor. The Champions Meeting tools (CM Team Planner, Race Simulator, HP Calculator and Skill Recommender) live on [mihonostudios.com](https://mihonostudios.com).
 - Dashboard in English, Spanish, Portuguese, French and Italian.
 
 ## Compared with the Emulator Edition
@@ -31,7 +32,7 @@ It is the PC counterpart of [Zenno Rob Roy](https://github.com/Calandagan/Zenno-
 - **No emulator.** It runs on the Steam client: no MuMu, ADB, root or emulator settings.
 - **Background play.** You keep the mouse and the keyboard while the bot plays.
 - **One-button start.** START SESSION opens the game through Steam and starts everything.
-- **New in the PC edition:** Independent Training, Career Lab, Smart events, the Infirmary, the new watchdog, the Happy Meek value model and the account-based CM Team Planner.
+- **New in the PC edition:** Independent Training, Career Lab, Smart events, the Infirmary, the new watchdog, the Happy Meek value model, game speed & skips and race recording.
 
 Your emulator presets show up read-only; **Copy to Rulership** makes your own editable copy.
 
@@ -102,8 +103,9 @@ Most releases keep the same GPU pack, so the one you already have keeps working.
 | Launcher | GPU pack |
 | --- | --- |
 | 0.3.0 | 0.2.0 |
+| 0.4.0 | 0.2.0 |
 
-> The text file inside GPU pack 0.2.0 says it works only with launcher 0.2.0. That text is outdated: pack 0.2.0 is the right pack for 0.3.0.
+> The text file inside GPU pack 0.2.0 says it works only with launcher 0.2.0. That text is outdated: pack 0.2.0 is the right pack for 0.3.0 and 0.4.0.
 
 **To install it**, close the launcher and extract the pack into the folder that contains `ZennoRobRoyPc.exe`. If Windows asks, replace the files. In **Game & bridge**, "Text reading (OCR)" shows the pack version.
 
@@ -122,6 +124,7 @@ If your card or its driver cannot run the pack, the bot goes back to the normal 
 ## Known Limitations
 
 - Steam (Global) only. The DMM version is not supported yet.
+- Game speed & skips only work on the game version a release was checked on; after a game update they stay off until a release supports it.
 - Club dailies (shoe requests and donations) are skipped on Steam; do them by hand.
 - The bot is tuned for a 1308 × 736 game window; full screen and other sizes are not supported.
 - Independent Training uses agenda slots 1–3.
